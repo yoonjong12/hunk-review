@@ -1,0 +1,9 @@
+{
+  "name": "hunk-review",
+  "version": "0.1.0",
+  "description": "Bridge plugin that connects Hunk terminal diff viewer and Claude Code for interactive agent-assisted code review",
+  "author": {
+    "name": "yoonjong12",
+    "email": "yjs7658@gmail.com"
+  }
+}
