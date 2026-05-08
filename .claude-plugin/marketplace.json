@@ -1,0 +1,13 @@
+{
+  "name": "hunk-review",
+  "owner": {
+    "name": "yoonjong12"
+  },
+  "plugins": [
+    {
+      "name": "hunk-review",
+      "source": "./",
+      "description": "Bridge plugin that connects Hunk terminal diff viewer and Claude Code for interactive agent-assisted code review"
+    }
+  ]
+}
